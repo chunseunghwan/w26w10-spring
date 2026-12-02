@@ -38,3 +38,6 @@ out/
 
 ### Kotlin ###
 .kotlin
+
+### 의존성 주입 예제 (개인 공부용, 업로드 제외) ###
+src/main/kotlin/kr/ac/kumoh/s20231161/w26w10spring/di/
